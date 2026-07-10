@@ -80,11 +80,7 @@ background-repeat: no-repeat;
     text-align: center;
     align-items: center;
     padding: 120px 20px 60px;
-    /* flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
-    align-items: center;
-    padding: 120px 20px 60px;  */
+    
 }
 .hero-section{
     max-width: 900px;
@@ -139,29 +135,16 @@ background-repeat: no-repeat;
     font-weight:600;
     
 
-    /* transition:.3s; */
+    
 }
 
-/* .common-btn:hover{
 
-    background:#1D45C7;
-
-    transform:translateY(-3px);
-} */
- /* .parent{
-    margin: 60px auto;
-    text-align: center;
-    
-} */
 .card{
     margin-top: 20px;
     display: grid;
     gap: 35px;
     grid-template-columns: repeat(2, 1fr);
-    /* grid-auto-rows: repeat(2, auto); */
-    /* grid-template-areas:
-    "one two"
-    "three four" */
+    
 }
 .parent-container{
 
@@ -525,7 +508,7 @@ nav ul{
     max-width:1200px;
     margin:0 auto;
 }
-/* Top */
+
 
 .footer-top{
     display:flex;
@@ -534,7 +517,7 @@ nav ul{
     margin-bottom:30px;
 }
 
-/* Logo */
+
 
 .footer-logo{
     display: flex;
@@ -554,7 +537,7 @@ nav ul{
     font-weight: 700;
 }
 
-/* Social Icons */
+
 
 .social-icons{
     display: flex;
@@ -585,7 +568,7 @@ nav ul{
     transform: translateY(-5px);
 }
 
-/* Divider */
+
 
 .footer hr{
     border:none;
@@ -594,7 +577,7 @@ nav ul{
     margin:25px 0;
 }
 
-/* Bottom */
+
 
 .footer-bottom{
     text-align: center;
